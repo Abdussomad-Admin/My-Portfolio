@@ -7,7 +7,7 @@ const defaults={
   about:"I'm a passionate Software Developer and Engineering Student with a strong interest in building scalable solutions and solving real-world problems.",
   email:"your-email@example.com", location:"Nigeria", github:"", linkedin:"",
   skills:["C#",".NET","Python","JavaScript","React","MySQL","Git","Docker"],
-  projects:[],
+  projects:[{id:"invoice-ai",title:"Invoice AI",category:"Web App",description:"Helps with invoicing",stack:"C#, .NET, React",url:"https://invoice-ai-frontend-seven.vercel.app",image:"",youtubeUrl:""}],
   experience:[["Present","Software Developer & Student","Building skills and projects"],["Learning Phase","Building Skills and Projects","Continuously learning and creating"],["Future Goals","Innovate and Lead","Growing in technology"]]
 };
 let saved={};try{saved=JSON.parse(localStorage.getItem(STORAGE_KEY)||"{}")}catch{}
